@@ -1,0 +1,237 @@
+/* ELEMENTS */
+
+body,
+html {
+  height: 100%;
+  overflow-x: hidden;
+  scroll-behavior: auto;
+}
+
+footer {
+  text-align: center;
+  letter-spacing: 1px;
+  background-color: rgb(74, 74, 74);
+  color: rgb(255, 255, 255);
+  padding: 20px 0;
+  width: 100%;
+  border-top: 5px solid rgb(128, 128, 128);
+  bottom: 0;
+}
+
+/* CLASSES */
+
+/* colours */
+
+.text-brown {
+  color: rgb(130, 55, 55) !important;
+}
+
+.text-purple {
+  color: rgb(104, 43, 147) !important;
+}
+
+.text-blood {
+  color: rgb(119, 0, 1) !important;
+}
+
+.bg-blood {
+  background-color: rgb(119, 0, 1) !important;
+}
+
+.bg-darkBlack {
+  background-color: rgb(26, 27, 27) !important;
+}
+
+.bg-green {
+  background-color: rgb(54, 91, 54) !important;
+}
+
+/* Fonts */
+
+.TIMES {
+  font-family: "Times New Roman", Times, serif;
+}
+
+.Cambria {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.IMPACT {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+.verdana {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Change BG img */
+
+.TomoYama {
+  /* Affects the picture for the card on Malaysia in WW2 in info.html */
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/8/8a/Yamashita.jpg);
+}
+
+.JapId {
+  /* Affects the picture for the card on Indonesia in WW2 in info.html */
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Pah_Wongso%27s_Japanese_occupation_registration_card.jpg/800px-Pah_Wongso%27s_Japanese_occupation_registration_card.jpg);
+}
+
+.SookChing {
+  /* Affects the picture for card on Singapore in WW2 in info.html */
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Sook_Ching_Centre_site.JPG/1280px-Sook_Ching_Centre_site.JPG);
+}
+
+.TunkuPhoto {
+  /* Affects the picture for the card on malaysian independence in info.html */
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Tunku_abd_rahman_%28cropped%2C_4to3_port%29.jpg/800px-Tunku_abd_rahman_%28cropped%2C_4to3_port%29.jpg);
+}
+
+.LKY {
+  /* Affects the picture for the card on singapore independence in info.html */
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/1/14/Mr._Lee_Kuan_Yew_Mayoral_reception_1965_%28cropped%29.jpg);
+}
+
+.Sukarno {
+  /* Affects the picture for the card on indonesian independence in info.htm */
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Presiden_Sukarno.jpg/800px-Presiden_Sukarno.jpg);
+}
+
+.banner1 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    /* From batik wiki */
+      url(https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Batik_pedalaman_-_sidha_drajat.JPG/1920px-Batik_pedalaman_-_sidha_drajat.JPG);
+  height: 50%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.banner2 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    /* https://www.britannica.com/place/Malay-Archipelago */
+      url(../images/MalayArchipelagoPic.jpeg);
+  height: 100%;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.banner-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.bg-interactive {
+  /* From batik in indonesia wiki */
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/a/a2/COLLECTIE_TROPENMUSEUM_Katoenen_wikkelrok_met_geometrisch_patroon_TMnr_5713-2.jpg);
+  background-position: center;
+}
+
+.lower-opacity {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+}
+
+.coverNoRepeat {
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-position: top !important;
+}
+
+/* cards */
+.flip-card {
+  perspective: 1000px; /* Enable 3D perspective */
+  transition: transform 0.3s ease;
+  cursor: pointer; /* Show pointer on hover */
+}
+.flip-card:hover {
+  transform: scale(1.03);
+}
+.flip-card-inner {
+  position: relative;
+  width: 300px;
+  height: 350px;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.flip-card-front {
+  background-color: #f8f9fa;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background-size: cover; /* Make background cover whole area */
+  background-position: center; /* Center image */
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  text-shadow: 1px 1px 4px black;
+}
+.flip-card-back {
+  background-color: rgba(119, 0, 1, 0.75);
+  color: rgb(255, 255, 255);
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Misc */
+
+.line {
+  border: none;
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+}
+
+.btn-like {
+  text-decoration: none !important;
+}
+
+.btn-like:hover {
+  transform: scale(0.75) !important;
+  background-color: #0d6efd !important;
+  color: white !important;
+  text-decoration: none !important;
+}
+
+/* OTHER */
+
+/* Responsiveness */
+
+.fixed-height {
+  height: 1400px; /* default height  for mobile */
+  overflow-y: auto;
+}
+
+/* Medium screens and up (Bootstrap md = 768px) */
+@media (min-width: 768px) {
+  .fixed-height {
+    height: 1000px; /* taller on tablets and desktops */
+  }
+}
+
+/* Large screens and up (Bootstrap lg = 992px) */
+@media (min-width: 992px) {
+  .fixed-height {
+    height: 600px; /* even taller on bigger desktops */
+  }
+}
